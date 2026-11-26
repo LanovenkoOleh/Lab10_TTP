@@ -1,0 +1,6 @@
+/out/
+/build/
+/.vs/
+/vcpkg_installed/
+*.db
+*.log
